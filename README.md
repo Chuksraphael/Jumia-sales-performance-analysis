@@ -1,1 +1,1 @@
-# comprehensive Jumia project documentation
+# Comprehensive Jumia Project Documentation
