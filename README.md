@@ -1,6 +1,6 @@
-# Comprehensive Jumia Project Documentation
+ Comprehensive Jumia Project Documentation
 
-# Jumia Sales Performance and Business Intelligence Dashboard
+Jumia Sales Performance and Business Intelligence Dashboard
 
 ## Project Overview
 
