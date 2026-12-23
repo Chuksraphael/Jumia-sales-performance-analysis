@@ -98,7 +98,7 @@ The project seeks to:
 
 ## Dashboard Preview
 
-![Jumia Executive Summary Dashboard](Dashboard/Jumia_Executive_Summary.webp)
+![Jumia Executive Summary](./Jumia_Executive_Summary.webp)
 
 ## Conclusion
 
